@@ -1,0 +1,8 @@
+
+豆包，这台海马云关机无存档，请按上次经验快速恢复，顺序不要换：
+1. 装好/打开 Muse，停在登录页等我登录配对；
+2. 登录后在 Muse 设置里打开 Computer use（电脑控制）和 File system access（文件访问），弹窗点允许；
+3. 装好/打开云界线，停在登录页等我登录选节点；
+4. 把恢复包放到 C:\muse-work\bootstrap\，在 PowerShell 跑：
+powershell -ExecutionPolicy Bypass -File C:\muse-work\bootstrap\bootstrap.ps1 -InstallPython -InstallGit -InstallCodex
+5. 跑完把 C:\muse-work\out\ 里的 bootstrap 报告和 GPU 信息告诉我，停下等我下一步，不要自行做其他事。

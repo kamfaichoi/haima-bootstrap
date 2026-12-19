@@ -1,0 +1,5 @@
+豆包，把这台云电脑恢复到工作环境，按顺序做，每步报耗时，失败只重试一次：
+1. 检查云界线：未装或未登录就停下告诉我，不要搜索广告或下载站。
+2. 从 https://raw.githubusercontent.com/kamfaichoi/haima-bootstrap/main/bootstrap.ps1 下载到 C:\muse-work\bootstrap\bootstrap.ps1，核对 SHA-256 必须等于 16b74cec23c191f430ca4cf7ff978e5dd7a3c8487bdc503713ce7afab6d76e2f；不匹配或下载失败就停下，不要运行。
+3. PowerShell 运行：powershell -ExecutionPolicy Bypass -File C:\muse-work\bootstrap\bootstrap.ps1 -InstallPython -InstallGit -InstallCodex。UAC 停下等我点允许，不绕过、不输密码。
+4. 逐行报告“通过/未通过/未测到”：GPU 名称/显存/驱动、Python/Git/Node/Codex 版本、网络、磁盘剩余、每步耗时。没测到写未测到不猜。不装 Torch/权重/Chrome/VSCode。做完停下等我下一步。

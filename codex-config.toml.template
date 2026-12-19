@@ -1,0 +1,9 @@
+# Copy to %USERPROFILE%\.codex\config.toml and fill provider per existing 1050Ti setup.
+# NO API KEY IN THIS FILE. Key via environment variable only.
+model = "gpt-6-astra"
+# fallback if 503 / quota: gpt-6.1-sol  (codex -m gpt-6.1-sol)
+approval_policy = "never"
+sandbox_mode = "danger-full-access"
+# [model_providers.<name>]
+# base_url = "<fill from existing setup, do not paste key here>"
+# env_key = "<ENV_VAR_NAME_HOLDING_KEY>"
